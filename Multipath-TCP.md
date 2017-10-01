@@ -1,0 +1,1 @@
+* Raiciu, Costin, et al. "[How hard can it be? designing and implementing a deployable multipath TCP.](https://www.usenix.org/system/files/conference/nsdi12/nsdi12-final125.pdf)" Proceedings of the 9th USENIX conference on Networked Systems Design and Implementation. USENIX Association, 2012.
