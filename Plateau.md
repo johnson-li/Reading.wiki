@@ -1,1 +1,1 @@
-* Eisenbud, Daniel E., et al. "[Maglev: A Fast and Reliable Software Network Load Balancer.](https://www.usenix.org/system/files/conference/nsdi16/nsdi16-paper-eisenbud.pdf)" NSDI. 2016.
+* Eisenbud, Daniel E., et al. "[Maglev: A Fast and Reliable Software Network Load Balancer.](https://www.usenix.org/system/files/conference/nsdi16/nsdi16-paper-eisenbud.pdf)" USENIX NSDI. 2016.
