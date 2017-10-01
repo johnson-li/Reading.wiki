@@ -1,1 +1,4 @@
+* Rizzo, Luigi. "[Netmap: a novel framework for fast packet I/O.](https://www.usenix.org/system/files/conference/atc12/atc12-final186.pdf)" USENIX Security, 2012.
 * Marinos, Ilias, Robert NM Watson, and Mark Handley. "[Network stack specialization for performance.](https://no-shoveling.com/wp-content/uploads/2014/07/network_stack_specialization_for_performance.pdf)" ACM SIGCOMM, 2014.
+* Jeong, EunYoung, et al. "[mTCP: a Highly Scalable User-level TCP Stack for Multicore Systems.](https://www.usenix.org/system/files/conference/nsdi14/nsdi14-paper-jeong.pdf)" USENIX NSDI. 2014.
+* Yasukata, Yasukata, et al. "[StackMap: Low-Latency Networking with the OS Stack and Dedicated NICs](https://www.usenix.org/sites/default/files/conference/protected-files/atc16_slides_yasukata.pdf)" USENIX ATC, 2016.
