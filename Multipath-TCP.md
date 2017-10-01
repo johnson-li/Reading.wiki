@@ -1,1 +1,3 @@
+* Raiciu, Costin, et al. "[Improving datacenter performance and robustness with multipath TCP.](http://nets.cs.pub.ro/~costin/files/mptcp_dc_sigcomm.pdf)" ACM SIGCOMM Computer Communication Review. Vol. 41. No. 4. ACM, 2011.
+* Wischik, Damon, et al. "[Wischik, Damon, et al. "Design, Implementation and Evaluation of Congestion Control for Multipath TCP." NSDI. Vol. 11. 2011.](https://www.usenix.org/legacy/event/nsdi11/tech/full_papers/Wischik.pdf)" NSDI. Vol. 11. 2011.
 * Raiciu, Costin, et al. "[How hard can it be? designing and implementing a deployable multipath TCP.](https://www.usenix.org/system/files/conference/nsdi12/nsdi12-final125.pdf)" Proceedings of the 9th USENIX conference on Networked Systems Design and Implementation. USENIX Association, 2012.
