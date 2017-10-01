@@ -1,0 +1,1 @@
+* Marinos, Ilias, Robert NM Watson, and Mark Handley. "[Network stack specialization for performance.](https://no-shoveling.com/wp-content/uploads/2014/07/network_stack_specialization_for_performance.pdf)" ACM SIGCOMM Computer Communication Review. Vol. 44. No. 4. ACM, 2014.
