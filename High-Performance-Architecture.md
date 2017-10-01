@@ -1,3 +1,4 @@
+* Pariag, David, et al. "[Comparing the performance of web server architectures.](http://www.cs.ubc.ca/labs/dsg/Sem_Winter_2007/eurosys-2007.pdf)" ACM SIGOPS, 2007.
 * Rizzo, Luigi. "[Netmap: a novel framework for fast packet I/O.](https://www.usenix.org/system/files/conference/atc12/atc12-final186.pdf)" USENIX Security, 2012.
 * Marinos, Ilias, Robert NM Watson, and Mark Handley. "[Network stack specialization for performance.](https://no-shoveling.com/wp-content/uploads/2014/07/network_stack_specialization_for_performance.pdf)" ACM SIGCOMM, 2014.
 * Jeong, EunYoung, et al. "[mTCP: a Highly Scalable User-level TCP Stack for Multicore Systems.](https://www.usenix.org/system/files/conference/nsdi14/nsdi14-paper-jeong.pdf)" USENIX NSDI. 2014.
