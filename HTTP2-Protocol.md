@@ -1,1 +1,1 @@
-* Wang, Xiao Sophia, et al. "[How speedy is SPDY?](https://www.usenix.org/system/files/conference/nsdi14/nsdi14-paper-wang_xiao_sophia.pdf)" NSDI. 2014.
+* Wang, Xiao Sophia, et al. "[How speedy is SPDY?](https://www.usenix.org/system/files/conference/nsdi14/nsdi14-paper-wang_xiao_sophia.pdf)" USENIX NSDI. 2014.
