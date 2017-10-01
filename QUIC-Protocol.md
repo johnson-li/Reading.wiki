@@ -1,1 +1,2 @@
+* [QUIC RFC](https://github.com/quicwg/base-drafts)
 * Langley, Adam, et al. "[The QUIC Transport Protocol: Design and Internet-Scale Deployment.](http://delivery.acm.org/10.1145/3100000/3098842/p183-Langley.pdf)" Proceedings of the Conference of the ACM Special Interest Group on Data Communication. ACM, 2017.
